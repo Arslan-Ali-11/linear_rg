@@ -1,0 +1,2874 @@
+{
+  "Audi": {
+    "A3": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2018,
+      "year_max": 2018,
+      "mileage_min": 0,
+      "mileage_max": 120000
+    },
+    "A5": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black"
+      ],
+      "year_min": 2019,
+      "year_max": 2019,
+      "mileage_min": 126900,
+      "mileage_max": 126900
+    }
+  },
+  "Changan": {
+    "19/20": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "white"
+      ],
+      "year_min": 2020,
+      "year_max": 2020,
+      "mileage_min": 12345,
+      "mileage_max": 12345
+    },
+    "Alsvin": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Blue",
+        "White"
+      ],
+      "year_min": 2021,
+      "year_max": 2024,
+      "mileage_min": 58000,
+      "mileage_max": 94000
+    },
+    "Karvaan": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Silver",
+        "White"
+      ],
+      "year_min": 2020,
+      "year_max": 2025,
+      "mileage_min": 37000,
+      "mileage_max": 150000
+    },
+    "Oshan X7": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Blue",
+        "White"
+      ],
+      "year_min": 2022,
+      "year_max": 2026,
+      "mileage_min": 0,
+      "mileage_max": 66699
+    }
+  },
+  "Chery": {
+    "Tiggo 4 Pro": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "White"
+      ],
+      "year_min": 2022,
+      "year_max": 2023,
+      "mileage_min": 32000,
+      "mileage_max": 34000
+    },
+    "Tiggo 8 Pro": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2022,
+      "year_max": 2022,
+      "mileage_min": 58000,
+      "mileage_max": 135000
+    }
+  },
+  "Chevrolet": {
+    "Joy": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Gold"
+      ],
+      "year_min": 2006,
+      "year_max": 2006,
+      "mileage_min": 175000,
+      "mileage_max": 200000
+    }
+  },
+  "DFSK": {
+    "Glory 580": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "White"
+      ],
+      "year_min": 2021,
+      "year_max": 2023,
+      "mileage_min": 31500,
+      "mileage_max": 90000
+    }
+  },
+  "Daewoo": {
+    "Racer": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Silver"
+      ],
+      "year_min": 1993,
+      "year_max": 1993,
+      "mileage_min": 200000,
+      "mileage_max": 200000
+    }
+  },
+  "Daihatsu": {
+    "Atrai Wagon": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2020,
+      "year_max": 2020,
+      "mileage_min": 36000,
+      "mileage_max": 36000
+    },
+    "Cast": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Blue",
+        "Other"
+      ],
+      "year_min": 2015,
+      "year_max": 2016,
+      "mileage_min": 76000,
+      "mileage_max": 118000
+    },
+    "Charade": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 1986,
+      "year_max": 1986,
+      "mileage_min": 96789,
+      "mileage_max": 96789
+    },
+    "Cuore": {
+      "fuel": [
+        "LPG",
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Beige",
+        "Blue",
+        "Gold",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2002,
+      "year_max": 2010,
+      "mileage_min": 786,
+      "mileage_max": 240000
+    },
+    "Hijet": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2013,
+      "year_max": 2018,
+      "mileage_min": 98800,
+      "mileage_max": 100000
+    },
+    "Mira": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Beige",
+        "Black",
+        "Burgundy",
+        "Other",
+        "Red",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2008,
+      "year_max": 2022,
+      "mileage_min": 30000,
+      "mileage_max": 190000
+    },
+    "Move": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2012,
+      "year_max": 2012,
+      "mileage_min": 93000,
+      "mileage_max": 93000
+    },
+    "Rocky": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black"
+      ],
+      "year_min": 2020,
+      "year_max": 2020,
+      "mileage_min": 24500,
+      "mileage_max": 24500
+    },
+    "Taft": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Green"
+      ],
+      "year_min": 2022,
+      "year_max": 2022,
+      "mileage_min": 48000,
+      "mileage_max": 48000
+    }
+  },
+  "Deepal": {
+    "S05": {
+      "fuel": [
+        "REEV"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "New"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2026,
+      "year_max": 2026,
+      "mileage_min": 0,
+      "mileage_max": 0
+    }
+  },
+  "FAW": {
+    "X-PV": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Grey"
+      ],
+      "year_min": 2020,
+      "year_max": 2020,
+      "mileage_min": 94000,
+      "mileage_max": 94000
+    }
+  },
+  "GWM": {
+    "Tank 500": {
+      "fuel": [
+        "Hybrid",
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "New"
+      ],
+      "color": [
+        "Black",
+        "White"
+      ],
+      "year_min": 2026,
+      "year_max": 2026,
+      "mileage_min": 0,
+      "mileage_max": 0
+    }
+  },
+  "Haval": {
+    "H6": {
+      "fuel": [
+        "Hybrid",
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Grey",
+        "White"
+      ],
+      "year_min": 2024,
+      "year_max": 2026,
+      "mileage_min": 0,
+      "mileage_max": 29000
+    },
+    "Jolion": {
+      "fuel": [
+        "Hybrid",
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2023,
+      "year_max": 2025,
+      "mileage_min": 7000,
+      "mileage_max": 45000
+    }
+  },
+  "Honda": {
+    "Accord": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Silver"
+      ],
+      "year_min": 2005,
+      "year_max": 2005,
+      "mileage_min": 128000,
+      "mileage_max": 128000
+    },
+    "BR-V": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Grey",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2017,
+      "year_max": 2021,
+      "mileage_min": 45000,
+      "mileage_max": 129000
+    },
+    "City": {
+      "fuel": [
+        "LPG",
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Brown",
+        "Gold",
+        "Grey",
+        "Silver",
+        "White"
+      ],
+      "year_min": 1997,
+      "year_max": 2022,
+      "mileage_min": 0,
+      "mileage_max": 150000
+    },
+    "City Aspire": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Grey",
+        "Other",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2014,
+      "year_max": 2025,
+      "mileage_min": 14000,
+      "mileage_max": 129000
+    },
+    "City IDSI": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Blue",
+        "Grey",
+        "Silver"
+      ],
+      "year_min": 2004,
+      "year_max": 2008,
+      "mileage_min": 1234,
+      "mileage_max": 482000
+    },
+    "City IVTEC": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Grey",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2013,
+      "year_max": 2026,
+      "mileage_min": 0,
+      "mileage_max": 220000
+    },
+    "City Vario": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Grey"
+      ],
+      "year_min": 2004,
+      "year_max": 2004,
+      "mileage_min": 184757,
+      "mileage_max": 184757
+    },
+    "Civic": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Grey",
+        "Silver",
+        "White"
+      ],
+      "year_min": 1996,
+      "year_max": 2017,
+      "mileage_min": 2,
+      "mileage_max": 190000
+    },
+    "Civic EXi": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Blue",
+        "Gold",
+        "Red",
+        "Silver"
+      ],
+      "year_min": 1994,
+      "year_max": 2005,
+      "mileage_min": 40000,
+      "mileage_max": 654321
+    },
+    "Civic Oriel": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Grey",
+        "Other",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2014,
+      "year_max": 2023,
+      "mileage_min": 10500,
+      "mileage_max": 125000
+    },
+    "Civic Prosmetic": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Grey",
+        "Red",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2009,
+      "year_max": 2019,
+      "mileage_min": 0,
+      "mileage_max": 150000
+    },
+    "Civic RS": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2019,
+      "year_max": 2019,
+      "mileage_min": 94500,
+      "mileage_max": 94500
+    },
+    "Civic Turbo 1.5": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "White"
+      ],
+      "year_min": 2016,
+      "year_max": 2022,
+      "mileage_min": 0,
+      "mileage_max": 22540
+    },
+    "Civic VTi": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "White"
+      ],
+      "year_min": 2004,
+      "year_max": 2015,
+      "mileage_min": 118500,
+      "mileage_max": 236436
+    },
+    "Civic VTi Oriel": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black"
+      ],
+      "year_min": 2020,
+      "year_max": 2020,
+      "mileage_min": 85000,
+      "mileage_max": 85000
+    },
+    "Civic VTi Oriel Prosmatec": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Other",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2008,
+      "year_max": 2021,
+      "mileage_min": 0,
+      "mileage_max": 170000
+    },
+    "Fit": {
+      "fuel": [
+        "Hybrid"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Silver"
+      ],
+      "year_min": 2014,
+      "year_max": 2014,
+      "mileage_min": 128500,
+      "mileage_max": 128500
+    },
+    "Freed": {
+      "fuel": [
+        "Hybrid"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black"
+      ],
+      "year_min": 2013,
+      "year_max": 2013,
+      "mileage_min": 124000,
+      "mileage_max": 124000
+    },
+    "Grace Hybrid": {
+      "fuel": [
+        "Hybrid"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Blue",
+        "White"
+      ],
+      "year_min": 2015,
+      "year_max": 2019,
+      "mileage_min": 112000,
+      "mileage_max": 152277
+    },
+    "HR-V VTI": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Silver"
+      ],
+      "year_min": 2022,
+      "year_max": 2023,
+      "mileage_min": 57000,
+      "mileage_max": 108000
+    },
+    "Insight": {
+      "fuel": [
+        "Hybrid"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black"
+      ],
+      "year_min": 2020,
+      "year_max": 2020,
+      "mileage_min": 66500,
+      "mileage_max": 66500
+    },
+    "N Box Slash": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2015,
+      "year_max": 2015,
+      "mileage_min": 71000,
+      "mileage_max": 71000
+    },
+    "N One": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black"
+      ],
+      "year_min": 2014,
+      "year_max": 2014,
+      "mileage_min": 140000,
+      "mileage_max": 140000
+    },
+    "N Wgn": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black"
+      ],
+      "year_min": 2022,
+      "year_max": 2022,
+      "mileage_min": 22000,
+      "mileage_max": 22000
+    },
+    "Vezel": {
+      "fuel": [
+        "Hybrid",
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Brown",
+        "Burgundy",
+        "Green",
+        "Grey",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2014,
+      "year_max": 2019,
+      "mileage_min": 0,
+      "mileage_max": 177000
+    }
+  },
+  "Hyundai": {
+    "Elantra": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "White"
+      ],
+      "year_min": 2021,
+      "year_max": 2022,
+      "mileage_min": 71000,
+      "mileage_max": 85000
+    },
+    "Other": {
+      "fuel": [
+        "LPG"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black"
+      ],
+      "year_min": 1993,
+      "year_max": 1993,
+      "mileage_min": 200000,
+      "mileage_max": 200000
+    },
+    "Santro": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Grey",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2004,
+      "year_max": 2014,
+      "mileage_min": 0,
+      "mileage_max": 210000
+    },
+    "Sonata": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Blue",
+        "White"
+      ],
+      "year_min": 2020,
+      "year_max": 2025,
+      "mileage_min": 1500,
+      "mileage_max": 174000
+    },
+    "Tucson": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2021,
+      "year_max": 2022,
+      "mileage_min": 7000,
+      "mileage_max": 99000
+    }
+  },
+  "Isuzu": {
+    "D-Max V-Cross": {
+      "fuel": [
+        "Diesel"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Green"
+      ],
+      "year_min": 2019,
+      "year_max": 2019,
+      "mileage_min": 136536,
+      "mileage_max": 136536
+    }
+  },
+  "JAC": {
+    "T9": {
+      "fuel": [
+        "Diesel"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black"
+      ],
+      "year_min": 2025,
+      "year_max": 2025,
+      "mileage_min": 14000,
+      "mileage_max": 21000
+    }
+  },
+  "Jaecoo": {
+    "J5": {
+      "fuel": [
+        "Hybrid"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2026,
+      "year_max": 2026,
+      "mileage_min": 3200,
+      "mileage_max": 3200
+    }
+  },
+  "Jeep": {
+    "M 151": {
+      "fuel": [
+        "Diesel"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Green"
+      ],
+      "year_min": 1986,
+      "year_max": 1986,
+      "mileage_min": 878494,
+      "mileage_max": 878494
+    }
+  },
+  "Jetour": {
+    "Dashing": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2026,
+      "year_max": 2026,
+      "mileage_min": 8400,
+      "mileage_max": 8400
+    }
+  },
+  "KIA": {
+    "Classic": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Blue"
+      ],
+      "year_min": 2000,
+      "year_max": 2000,
+      "mileage_min": 100000,
+      "mileage_max": 100000
+    },
+    "GRAND CARNIVAL": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black"
+      ],
+      "year_min": 2018,
+      "year_max": 2018,
+      "mileage_min": 67000,
+      "mileage_max": 67000
+    },
+    "Picanto": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Silver",
+        "White"
+      ],
+      "year_min": 2020,
+      "year_max": 2023,
+      "mileage_min": 30000,
+      "mileage_max": 107000
+    },
+    "STONIC": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Other",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2022,
+      "year_max": 2023,
+      "mileage_min": 37000,
+      "mileage_max": 88000
+    },
+    "Sorento": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "White"
+      ],
+      "year_min": 2021,
+      "year_max": 2024,
+      "mileage_min": 49000,
+      "mileage_max": 166000
+    },
+    "Sportage": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Blue",
+        "Grey",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2003,
+      "year_max": 2024,
+      "mileage_min": 0,
+      "mileage_max": 400000
+    }
+  },
+  "MG": {
+    "HS": {
+      "fuel": [
+        "Hybrid",
+        "PHEV",
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "White"
+      ],
+      "year_min": 2021,
+      "year_max": 2025,
+      "mileage_min": 0,
+      "mileage_max": 87000
+    },
+    "ZS": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2021,
+      "year_max": 2021,
+      "mileage_min": 0,
+      "mileage_max": 66000
+    }
+  },
+  "Mazda": {
+    "Carol": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Silver"
+      ],
+      "year_min": 2019,
+      "year_max": 2022,
+      "mileage_min": 26600,
+      "mileage_max": 61000
+    },
+    "Flair": {
+      "fuel": [
+        "Hybrid"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Blue"
+      ],
+      "year_min": 2020,
+      "year_max": 2020,
+      "mileage_min": 75500,
+      "mileage_max": 75500
+    }
+  },
+  "Mercedes": {
+    "C Class": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Other",
+        "White"
+      ],
+      "year_min": 1994,
+      "year_max": 2020,
+      "mileage_min": 100000,
+      "mileage_max": 200000
+    },
+    "E Class": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black"
+      ],
+      "year_min": 2013,
+      "year_max": 2013,
+      "mileage_min": 37000,
+      "mileage_max": 37000
+    }
+  },
+  "Mitsubishi": {
+    "Ek Wagon": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "White"
+      ],
+      "year_min": 2003,
+      "year_max": 2023,
+      "mileage_min": 19000,
+      "mileage_max": 26000
+    },
+    "Lancer": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "White"
+      ],
+      "year_min": 2005,
+      "year_max": 2006,
+      "mileage_min": 212000,
+      "mileage_max": 235000
+    },
+    "Pajero": {
+      "fuel": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Gold",
+        "White"
+      ],
+      "year_min": 1988,
+      "year_max": 1999,
+      "mileage_min": 100000,
+      "mileage_max": 120000
+    },
+    "Pajero Mini": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Green",
+        "White"
+      ],
+      "year_min": 1996,
+      "year_max": 1997,
+      "mileage_min": 100000,
+      "mileage_max": 230000
+    }
+  },
+  "Nissan": {
+    "AD Van": {
+      "fuel": [
+        "CNG"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2006,
+      "year_max": 2006,
+      "mileage_min": 200000,
+      "mileage_max": 200000
+    },
+    "Clipper": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Grey"
+      ],
+      "year_min": 2018,
+      "year_max": 2019,
+      "mileage_min": 90000,
+      "mileage_max": 138000
+    },
+    "Dayz": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Purple",
+        "White"
+      ],
+      "year_min": 2015,
+      "year_max": 2022,
+      "mileage_min": 33000,
+      "mileage_max": 100000
+    },
+    "Dayz Highway Star": {
+      "fuel": [
+        "Hybrid",
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Blue"
+      ],
+      "year_min": 2013,
+      "year_max": 2021,
+      "mileage_min": 46000,
+      "mileage_max": 88000
+    },
+    "Moco": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Blue",
+        "Red"
+      ],
+      "year_min": 2012,
+      "year_max": 2017,
+      "mileage_min": 119999,
+      "mileage_max": 131000
+    },
+    "Note E Power": {
+      "fuel": [
+        "Hybrid"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Brown",
+        "Silver"
+      ],
+      "year_min": 2020,
+      "year_max": 2021,
+      "mileage_min": 53000,
+      "mileage_max": 114172
+    },
+    "Sunny": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Other"
+      ],
+      "year_min": 1986,
+      "year_max": 1993,
+      "mileage_min": 200000,
+      "mileage_max": 300000
+    },
+    "Wingroad": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Silver"
+      ],
+      "year_min": 2011,
+      "year_max": 2011,
+      "mileage_min": 144000,
+      "mileage_max": 144000
+    }
+  },
+  "Peugeot": {
+    "2008 Active": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black"
+      ],
+      "year_min": 2022,
+      "year_max": 2022,
+      "mileage_min": 33000,
+      "mileage_max": 33000
+    },
+    "2008 Allure": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "White"
+      ],
+      "year_min": 2022,
+      "year_max": 2025,
+      "mileage_min": 15800,
+      "mileage_max": 50000
+    }
+  },
+  "Prince": {
+    "Pearl": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2022,
+      "year_max": 2022,
+      "mileage_min": 8000,
+      "mileage_max": 8000
+    }
+  },
+  "Proton": {
+    "Saga": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2022,
+      "year_max": 2022,
+      "mileage_min": 25000,
+      "mileage_max": 25000
+    },
+    "X70": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2022,
+      "year_max": 2022,
+      "mileage_min": 30000,
+      "mileage_max": 30000
+    }
+  },
+  "Suzuki": {
+    "APV": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "white"
+      ],
+      "year_min": 2016,
+      "year_max": 2016,
+      "mileage_min": 130405,
+      "mileage_max": 130405
+    },
+    "Alto": {
+      "fuel": [
+        "Hybrid",
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Beige",
+        "Black",
+        "Blue",
+        "Burgundy",
+        "Grey",
+        "Red",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2004,
+      "year_max": 2024,
+      "mileage_min": 38000,
+      "mileage_max": 216000
+    },
+    "Baleno": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Gold",
+        "Red"
+      ],
+      "year_min": 2005,
+      "year_max": 2005,
+      "mileage_min": 128300,
+      "mileage_max": 350000
+    },
+    "Bolan": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2008,
+      "year_max": 2022,
+      "mileage_min": 12000,
+      "mileage_max": 87554
+    },
+    "Cultus": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Grey",
+        "White"
+      ],
+      "year_min": 2006,
+      "year_max": 2017,
+      "mileage_min": 0,
+      "mileage_max": 148000
+    },
+    "Cultus VXL": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2004,
+      "year_max": 2024,
+      "mileage_min": 35500,
+      "mileage_max": 130000
+    },
+    "Cultus VXR": {
+      "fuel": [
+        "CNG",
+        "LPG",
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Beige",
+        "Blue",
+        "Green",
+        "Grey",
+        "Other",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2000,
+      "year_max": 2021,
+      "mileage_min": 0,
+      "mileage_max": 190000
+    },
+    "Every": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Silver",
+        "White"
+      ],
+      "year_min": 2015,
+      "year_max": 2021,
+      "mileage_min": 0,
+      "mileage_max": 123000
+    },
+    "FX": {
+      "fuel": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Blue",
+        "White",
+        "Yellow"
+      ],
+      "year_min": 1985,
+      "year_max": 1996,
+      "mileage_min": 25000,
+      "mileage_max": 100000
+    },
+    "Hustler": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Beige"
+      ],
+      "year_min": 2019,
+      "year_max": 2019,
+      "mileage_min": 31600,
+      "mileage_max": 31600
+    },
+    "Jimny": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2006,
+      "year_max": 2006,
+      "mileage_min": 106000,
+      "mileage_max": 106000
+    },
+    "Khyber": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Red",
+        "White"
+      ],
+      "year_min": 1991,
+      "year_max": 1999,
+      "mileage_min": 109,
+      "mileage_max": 100000
+    },
+    "Liana": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Grey",
+        "Red",
+        "White"
+      ],
+      "year_min": 2006,
+      "year_max": 2013,
+      "mileage_min": 50000,
+      "mileage_max": 158000
+    },
+    "Margalla": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 1995,
+      "year_max": 1995,
+      "mileage_min": 235000,
+      "mileage_max": 235000
+    },
+    "Mehran": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Silver"
+      ],
+      "year_min": 2004,
+      "year_max": 2016,
+      "mileage_min": 0,
+      "mileage_max": 200000
+    },
+    "Mehran VX": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Blue",
+        "Green",
+        "Grey",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2005,
+      "year_max": 2019,
+      "mileage_min": 24000,
+      "mileage_max": 140000
+    },
+    "Mehran VXR": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Blue",
+        "Grey",
+        "White"
+      ],
+      "year_min": 2007,
+      "year_max": 2019,
+      "mileage_min": 0,
+      "mileage_max": 650000
+    },
+    "Ravi": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "white"
+      ],
+      "year_min": 2009,
+      "year_max": 2009,
+      "mileage_min": 80000,
+      "mileage_max": 80000
+    },
+    "Swift": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Grey",
+        "Other",
+        "Red",
+        "Silver",
+        "White"
+      ],
+      "year_min": 1991,
+      "year_max": 2025,
+      "mileage_min": 11300,
+      "mileage_max": 275000
+    },
+    "Wagon R": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Grey",
+        "Silver",
+        "White"
+      ],
+      "year_min": 1996,
+      "year_max": 2021,
+      "mileage_min": 0,
+      "mileage_max": 232000
+    }
+  },
+  "Tesla": {
+    "Model 3": {
+      "fuel": [
+        "Electric"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2021,
+      "year_max": 2021,
+      "mileage_min": 233,
+      "mileage_max": 233
+    }
+  },
+  "Toyota": {
+    "Altis Grande": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Grey",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2016,
+      "year_max": 2026,
+      "mileage_min": 0,
+      "mileage_max": 142000
+    },
+    "Aqua": {
+      "fuel": [
+        "Hybrid",
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Blue",
+        "Burgundy",
+        "Grey",
+        "White"
+      ],
+      "year_min": 2012,
+      "year_max": 2020,
+      "mileage_min": 56000,
+      "mileage_max": 192981
+    },
+    "Belta": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Grey",
+        "White"
+      ],
+      "year_min": 2006,
+      "year_max": 2007,
+      "mileage_min": 0,
+      "mileage_max": 88000
+    },
+    "C-HR": {
+      "fuel": [
+        "Hybrid"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Silver",
+        "White"
+      ],
+      "year_min": 2017,
+      "year_max": 2018,
+      "mileage_min": 98000,
+      "mileage_max": 153000
+    },
+    "Corolla": {
+      "fuel": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Silver",
+        "White"
+      ],
+      "year_min": 1996,
+      "year_max": 2022,
+      "mileage_min": 1,
+      "mileage_max": 135000
+    },
+    "Corolla Altis": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Gold",
+        "Grey",
+        "Other",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2005,
+      "year_max": 2023,
+      "mileage_min": 0,
+      "mileage_max": 330000
+    },
+    "Corolla Axio": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Silver"
+      ],
+      "year_min": 2006,
+      "year_max": 2006,
+      "mileage_min": 180000,
+      "mileage_max": 180000
+    },
+    "Corolla Cross HEV X": {
+      "fuel": [
+        "Hybrid",
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Other",
+        "White"
+      ],
+      "year_min": 2024,
+      "year_max": 2025,
+      "mileage_min": 26000,
+      "mileage_max": 44000
+    },
+    "Corolla GLI": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Blue",
+        "Gold",
+        "Grey",
+        "Silver",
+        "White"
+      ],
+      "year_min": 1998,
+      "year_max": 2019,
+      "mileage_min": 60300,
+      "mileage_max": 281000
+    },
+    "Corolla XE": {
+      "fuel": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 1994,
+      "year_max": 2001,
+      "mileage_min": 150000,
+      "mileage_max": 285000
+    },
+    "Corolla XLI": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "White"
+      ],
+      "year_min": 2008,
+      "year_max": 2019,
+      "mileage_min": 0,
+      "mileage_max": 300000
+    },
+    "Crown": {
+      "fuel": [
+        "Diesel"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 1991,
+      "year_max": 1991,
+      "mileage_min": 786,
+      "mileage_max": 786
+    },
+    "Fortuner Legender": {
+      "fuel": [
+        "Diesel"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2023,
+      "year_max": 2023,
+      "mileage_min": 36000,
+      "mileage_max": 36000
+    },
+    "Fortuner Sigma": {
+      "fuel": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2019,
+      "year_max": 2022,
+      "mileage_min": 41000,
+      "mileage_max": 55000
+    },
+    "Fortuner V": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Grey",
+        "White"
+      ],
+      "year_min": 2017,
+      "year_max": 2020,
+      "mileage_min": 0,
+      "mileage_max": 44000
+    },
+    "HIACE": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "white"
+      ],
+      "year_min": 2020,
+      "year_max": 2020,
+      "mileage_min": 97000,
+      "mileage_max": 97000
+    },
+    "Harrier": {
+      "fuel": [
+        "Hybrid"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2014,
+      "year_max": 2014,
+      "mileage_min": 126000,
+      "mileage_max": 126000
+    },
+    "Hilux": {
+      "fuel": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2006,
+      "year_max": 2021,
+      "mileage_min": 99,
+      "mileage_max": 155000
+    },
+    "Land Cruiser": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "White"
+      ],
+      "year_min": 2004,
+      "year_max": 2021,
+      "mileage_min": 10000,
+      "mileage_max": 296676
+    },
+    "Mark II": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Green"
+      ],
+      "year_min": 2004,
+      "year_max": 2004,
+      "mileage_min": 122000,
+      "mileage_max": 122000
+    },
+    "Passo": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "New",
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Blue",
+        "Other",
+        "Red",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2007,
+      "year_max": 2022,
+      "mileage_min": 0,
+      "mileage_max": 205000
+    },
+    "Platz": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Silver"
+      ],
+      "year_min": 2002,
+      "year_max": 2002,
+      "mileage_min": 94321,
+      "mileage_max": 94321
+    },
+    "Prado": {
+      "fuel": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Silver",
+        "White"
+      ],
+      "year_min": 1996,
+      "year_max": 2021,
+      "mileage_min": 8989,
+      "mileage_max": 232323
+    },
+    "Prius": {
+      "fuel": [
+        "Hybrid"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Blue",
+        "Other",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2007,
+      "year_max": 2020,
+      "mileage_min": 90000,
+      "mileage_max": 250000
+    },
+    "Raize": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Blue",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2019,
+      "year_max": 2021,
+      "mileage_min": 42000,
+      "mileage_max": 124000
+    },
+    "Roomy": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Brown"
+      ],
+      "year_min": 2018,
+      "year_max": 2018,
+      "mileage_min": 1234,
+      "mileage_max": 1234
+    },
+    "Rush": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black"
+      ],
+      "year_min": 2007,
+      "year_max": 2007,
+      "mileage_min": 316500,
+      "mileage_max": 316500
+    },
+    "Sienta": {
+      "fuel": [
+        "Hybrid"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2016,
+      "year_max": 2016,
+      "mileage_min": 80000,
+      "mileage_max": 80000
+    },
+    "Surf": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Gold"
+      ],
+      "year_min": 1998,
+      "year_max": 1998,
+      "mileage_min": 237000,
+      "mileage_max": 237000
+    },
+    "Vitz": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Blue",
+        "Brown",
+        "Grey",
+        "Red",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2001,
+      "year_max": 2018,
+      "mileage_min": 83250,
+      "mileage_max": 158000
+    },
+    "Yaris": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Automatic",
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "Black",
+        "Grey",
+        "Silver",
+        "White"
+      ],
+      "year_min": 2020,
+      "year_max": 2026,
+      "mileage_min": 3700,
+      "mileage_max": 154312
+    }
+  },
+  "United": {
+    "Bravo": {
+      "fuel": [
+        "Petrol"
+      ],
+      "transmission": [
+        "Manual"
+      ],
+      "condition": [
+        "Used"
+      ],
+      "color": [
+        "White"
+      ],
+      "year_min": 2020,
+      "year_max": 2020,
+      "mileage_min": 74500,
+      "mileage_max": 74500
+    }
+  }
+}
