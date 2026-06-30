@@ -1,7 +1,9 @@
 # 🚗 Car Price Prediction Model — OLX Pakistan
 
 A machine learning project that predicts used car prices in the Pakistani market using listing data scraped from **OLX Pakistan**. The trained model is saved as a ready-to-use pipeline, intended to power a frontend application where users can get an instant price estimate for their car.
-
+# 🖥️ Frontend — Car Price Predictor (Streamlit App)
+ A simple, interactive web app built with Streamlit that lets users select their car's details and get an instant price estimate from the trained Linear Regression model.
+ ![alt text](image.png)
 ## 📋 Table of Contents
 
 - [About the Dataset](#about-the-dataset)
