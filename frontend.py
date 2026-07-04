@@ -9,64 +9,68 @@ import json
 st.set_page_config(page_title="Car Price Predictor", page_icon="🚗", layout="centered")
 
 st.title("🚗 Pakistani Used Car Price Predictor")
-st.write("Select your car's brand and model first — the remaining options will automatically "
-         "narrow down to only what's realistic for that specific car.")
+st.write("Compare price predictions from two different models: **Linear Regression** and **Decision Tree**.")
 
 # ----------------------------------------------------------
-# Load the trained model and the NESTED options hierarchy
+# Load BOTH trained models + the saved evaluation scores
 # (cached so they only load once, not on every interaction)
 # ----------------------------------------------------------
 @st.cache_resource
-def load_model():
-    return joblib.load("car_price_model.pkl")
+def load_models():
+    linear_model = joblib.load("linear_regression_model.pkl")
+    tree_model = joblib.load("decision_tree_model.pkl")
+    return linear_model, tree_model
+
+@st.cache_data
+def load_scores():
+    with open("model_scores.json", "r") as f:
+        return json.load(f)
 
 @st.cache_data
 def load_hierarchy():
     with open("car_options_hierarchy.json", "r") as f:
         return json.load(f)
 
-model = load_model()
+linear_model, tree_model = load_models()
+scores = load_scores()
 hierarchy = load_hierarchy()
 
 # ----------------------------------------------------------
-# STEP 1: Company Name dropdown (outside the form, so it can
-# trigger the next dropdown to update immediately)
+# Show both models' evaluation scores at the top, so users
+# know how trustworthy each model is before predicting
+# ----------------------------------------------------------
+st.subheader("📊 Model Performance (on test data)")
+col1, col2 = st.columns(2)
+
+with col1:
+    st.metric("Linear Regression R²", scores["Linear Regression"]["r2"])
+    st.caption(f"MAE: {scores['Linear Regression']['mae']:,.0f} PKR")
+
+with col2:
+    st.metric("Decision Tree R²", scores["Decision Tree"]["r2"])
+    st.caption(f"MAE: {scores['Decision Tree']['mae']:,.0f} PKR")
+
+st.divider()
+
+# ----------------------------------------------------------
+# Cascading dropdowns: Company -> Car Model -> characteristics
 # ----------------------------------------------------------
 company_name = st.selectbox("Company Name", sorted(hierarchy.keys()))
-
-# ----------------------------------------------------------
-# STEP 2: Car Model dropdown — only shows models that belong
-# to the company selected above
-# ----------------------------------------------------------
 available_models = sorted(hierarchy[company_name].keys())
 car_model = st.selectbox("Car Model", available_models)
-
-# ----------------------------------------------------------
-# STEP 3: Pull this specific company+model's real characteristics
-# ----------------------------------------------------------
 car_info = hierarchy[company_name][car_model]
 
-# ----------------------------------------------------------
-# STEP 4: Remaining inputs, all filtered to only valid options
-# for this exact company + model combination
-# ----------------------------------------------------------
 with st.form("car_form"):
     col1, col2 = st.columns(2)
 
     with col1:
         year = st.number_input(
-            "Year",
-            min_value=car_info["year_min"],
-            max_value=car_info["year_max"],
-            value=car_info["year_max"],
-            step=1
+            "Year", min_value=car_info["year_min"], max_value=car_info["year_max"],
+            value=car_info["year_max"], step=1
         )
         mileage = st.number_input(
-            "Mileage (km)",
-            min_value=car_info["mileage_min"],
-            max_value=car_info["mileage_max"],
-            value=car_info["mileage_min"],
-            step=1000
+            "Mileage (km)", min_value=car_info["mileage_min"], max_value=car_info["mileage_max"],
+            value=car_info["mileage_min"], step=1000
         )
         fuel = st.selectbox("Fuel Type", car_info["fuel"])
 
@@ -78,7 +82,7 @@ with st.form("car_form"):
     submitted = st.form_submit_button("Predict Price")
 
 # ----------------------------------------------------------
-# Run prediction when the form is submitted
+# Run BOTH models on submission and show results side by side
 # ----------------------------------------------------------
 if submitted:
     new_car = pd.DataFrame([{
@@ -92,11 +96,18 @@ if submitted:
         "color": color
     }])
 
-    predicted_price = model.predict(new_car)[0]
+    # Predict with both models -- same input, two different pipelines
+    linear_prediction = linear_model.predict(new_car)[0]
+    tree_prediction = tree_model.predict(new_car)[0]
 
-    st.success(f"### Estimated Price: {predicted_price:,.0f} PKR")
-    st.caption("This is an estimate based on historical listing data and should be used as a reference, not a final valuation.")
+    st.subheader("💰 Predicted Prices")
+    col1, col2 = st.columns(2)
 
-    if len(car_info["fuel"]) == 1 and len(car_info["color"]) <= 2:
-        st.info("ℹ️ This car model has very few listings in the training data, "
-                "so the prediction may be less reliable than for popular models.")
+    with col1:
+        st.success(f"**Linear Regression**\n\n### {linear_prediction:,.0f} PKR")
+
+    with col2:
+        st.success(f"**Decision Tree**\n\n### {tree_prediction:,.0f} PKR")
+
+    difference = abs(linear_prediction - tree_prediction)
+    st.caption(f"Difference between the two models: {difference:,.0f} PKR")

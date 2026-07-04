@@ -1,0 +1,12 @@
+{
+  "Linear Regression": {
+    "r2": 0.5563,
+    "mae": 1115765,
+    "rmse": 2732741
+  },
+  "Decision Tree": {
+    "r2": 0.607,
+    "mae": 1391232,
+    "rmse": 2571608
+  }
+}
